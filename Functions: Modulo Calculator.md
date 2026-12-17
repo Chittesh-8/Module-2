@@ -1,4 +1,4 @@
-# Functions in Python: Modulo Calculator
+# 2. Functions in Python: Modulo Calculator
 
 ## 🎯 Aim
 To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
@@ -10,10 +10,18 @@ To write a Python program that defines a function which accepts two values and r
 4. Get two integer inputs from the user.
 5. Call the `result` function with the user-provided values.
 
-## 🧾 Program
+## 💻 Program
+```py
+def result(a,b):
+    print(a%b)
 
-Add code Here
+a=int(input())
+b=int(input())
+result(a,b)
+```
 
 ## Output
+![Output](images/m2_p2.png)
 
 ## Result
+Successfully wrote a Python program that defines a function to compute and print the **modulo** of two values.
