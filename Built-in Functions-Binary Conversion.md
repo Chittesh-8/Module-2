@@ -1,4 +1,4 @@
-# Built-in Functions -Binary Conversion Using Built-in Functions in Python
+# 1. Built-in Functions - Binary Conversion in Python
 
 ## 🎯 Aim
 To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
@@ -8,10 +8,14 @@ To write a Python program to convert the number **16** into its **binary represe
 2. Use the built-in `bin()` function to convert the number to binary.
 3. Print the result.
 
-## 🧾 Program
-
-Add Code Here
+## 💻 Program
+```py
+a=16
+print(bin(a))
+```
 
 ## Output
+![Output](images/m2_p1.png)
 
 ## Result
+Successfully wrote a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
